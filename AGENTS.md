@@ -84,3 +84,4 @@ shares with other repos lives in the workspace repo (`jamhooks/workspace`), at
 |-----|----------------|
 | `product.md` | Writing any copy: who it is for, how JamHooks is sold, the open decisions (licence, prices, tone). |
 | `licensing.md` | Writing copy that names an edition or its limits (Free, Trial, Pro). |
+| `releasing.md` | Changing how the site deploys (a merge to `master` is a production deploy today). |

@@ -13,10 +13,10 @@ Manuals and reference live on the docs site (`../docs`); this site only links
 to them.
 
 Who JamHooks is for, how it is sold and which decisions are still open are in
-`CONTEXT.md` of the workspace repo (`jamhooks/workspace`; `../CONTEXT.md` when this repo
-is cloned there). Read it before writing copy. Until it says otherwise, don't call
-JamHooks open source, don't publish prices, and keep the tone of the copy already on
-this page.
+`agent-docs/product.md` of the workspace repo (`jamhooks/workspace`;
+`../agent-docs/product.md` when this repo is cloned there). Read it before writing copy.
+Until it says otherwise, don't call JamHooks open source, don't publish prices, and keep
+the tone of the copy already on this page.
 
 ## Commands
 
@@ -73,3 +73,14 @@ the runner is pinned (`ubuntu-24.04`); Dependabot proposes the bumps. Never repl
 with a tag. Node's version is in `.node-version`.
 
 Full Astro docs: https://docs.astro.build.
+
+## Agent docs
+
+This repo needs nothing beyond this file, so it has no `agent-docs/` folder. What it
+shares with other repos lives in the workspace repo (`jamhooks/workspace`), at
+`../agent-docs/` when this repo is cloned there.
+
+| Doc | Read it before |
+|-----|----------------|
+| `product.md` | Writing any copy: who it is for, how JamHooks is sold, the open decisions (licence, prices, tone). |
+| `licensing.md` | Writing copy that names an edition or its limits (Free, Trial, Pro). |
